@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <title>Главная · Magzhan Design</title>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Magzhan Design — разработка продающих сайтов под ключ" />
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css" />
+
+</head>
+<body id="top">
+  <header class="site-header p-0">
+    <nav class="navbar navbar-expand-lg navbar-dark" style="background:#0d0d0d;border-bottom:1px solid #1b1b1b;">
+      <div class="container">
+        <a class="navbar-brand d-flex align-items-center gap-2" href="index.html">
+          <img src="logo m.svg" alt="Magzhan Mukhambet" height="36">
+        </a>
+        <button class="navbar-toggler" type="button" data-bs-toggle="collapse"
+                data-bs-target="#mainNav" aria-controls="mainNav" aria-expanded="false" aria-label="Меню">
+          <span class="navbar-toggler-icon"></span>
+        </button>
+        <div class="collapse navbar-collapse justify-content-end" id="mainNav">
+          <ul class="navbar-nav align-items-lg-center gap-lg-4 main-nav">
+            <li class="nav-item"><a class="nav-link" data-active="index" href="index.html">Главная</a></li>
+            <li class="nav-item"><a class="nav-link" data-active="projects" href="projects.html">Кейсы</a></li>
+            <li class="nav-item"><a class="nav-link" data-active="reviews" href="reviews.html">Отзывы</a></li>
+            <li class="nav-item"><a class="nav-link" data-active="contacts" href="contacts.html">Контакты</a></li>
+          </ul>
+        </div>
+      </div>
+    </nav>
+  </header>
+
+<main>
+<section class="hero">
+  <div class="container">
+    <div class="row g-4 align-items-center">
+      <div class="col-lg-6">
+        <h1 class="hero-title">Разработка<br>продающих сайтов<br>под ключ <span class="fire">🔥</span></h1>
+        <p class="hero-sub">Разрабатываем сайты, для привлечения клиентов и развития вашего бизнеса с уникальным дизайном
+        и адаптивностью под любые устройства.</p>
+        <div class="d-flex gap-2">
+          <a href="contacts.html" class="btn btn-accent btn-lg">Оставить заявку</a>
+          <a href="projects.html" class="btn btn-outline-light btn-lg">Посмотреть кейсы</a>
+        </div>
+      </div>
+      <div class="col-lg-6">
+        <div class="phone-mockup rounded-4 shadow">
+          <img src="m.png" class="img-fluid rounded-4" loading="lazy">
+        </div>
+      </div>
+    </div>
+  </div>
+  <div class="ornament" aria-hidden="true"></div>
+</section>
+<section class="stage wrap-card">
+  <div class="container">
+    <h2 class="section-title"><span class="accent">Этапы</span> разработки</h2>
+    <div class="stage-grid">
+      <div class="stage-card"><h3>Анализ и планирование</h3><p>Изучаем ваш бизнес и задачи, чтобы составить чёткое техническое задание.</p></div>
+      <div class="stage-card"><h3>Дизайн и прототип</h3><p>Создаём структуру, стиль и уникальный дизайн сайта.</p></div>
+      <div class="stage-card"><h3>Разработка и интеграция</h3><p>Адаптивная верстка под любые устройства, формы и события.</p></div>
+      <div class="stage-card"><h3>Техническая поддержка</h3><p>Всегда на связи, обеспечиваем поддержку и помощь.</p></div>
+    </div>
+  </div>
+</section>
+<section class="cta-block">
+  <div class="container">
+    <div class="cta-inner">
+      <div class="row g-3 align-items-center">
+        <div class="col-lg-7">
+          <h2 class="mb-2">Остались вопросы?</h2>
+          <p class="mb-4">Оставьте свои данные и мы свяжемся с вами</p>
+          <form id="homeCtaForm" class="row g-2 cta-form" action="#" method="post" novalidate>
+            <div class="col-md-5"><input class="form-control form-control-lg" name="name" placeholder="Ваше имя" aria-label="Ваше имя" required></div>
+            <div class="col-md-5"><input class="form-control form-control-lg" name="phone" placeholder="+7 (777) 777 77 77" aria-label="Телефон" required></div>
+            <div class="col-md-2 d-grid"><button class="btn btn-dark btn-lg">Отправить</button></div>
+            <div class="col-12"><div class="form-msg" role="alert" aria-live="polite"></div></div>
+          </form>
+        </div>
+        <div class="col-lg-5 text-center">
+          <div class="question">
+            <img src="q.png" class="question-img img-fluid rounded-4" >
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+</main>
+<footer class="site-footer">
+  <div class="container py-4 d-grid gap-3 footer-grid">
+    <div>
+      <strong>Magzhan Design</strong><br>
+      <small>© 2024–2025. Все права защищены.</small>
+    </div>
+    <div>
+      <div>Тел: <a href="tel:+77777777777">+7 777 777 77 77</a></div>
+      <div>Email: <a href="mailto:hello@magzhan.com">hello@magzhan.com</a></div>
+    </div>
+    <div class="d-flex gap-2">
+      <a class="btn btn-outline-light btn-center" href="https://instagram.com/" target="_blank" rel="noopener">Instagram</a>
+      <a class="btn btn-outline-light btn-center" href="https://t.me/" target="_blank" rel="noopener">Telegram</a>
+      <a class="btn btn-outline-light btn-center" href="https://behance.net/" target="_blank" rel="noopener">Behance</a>
+    </div>
+  </div>
+</footer>
+<a href="#top" class="back-to-top" aria-label="Наверх">↑</a>
+<script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+<script src="app.js"></script>
+
+</body>
+</html>
